@@ -3,7 +3,7 @@
 Action Games are, naturally, all about Action! While most genres of gaming include action, games in these genres focus heavily on it. Your goal is to shoot better, hit harder, live longer, and to do all these things more and more stylishly along the way. 
 
 ## Action-Adventure
-![[gta.webp]]
+![[gta.webp]]]
 > Games like GTA while still full of action, are perhaps more so host to fantastical (or modern) worlds full of places to see and things to do. While games like GTA try to recreate entire states with plenty of activities to do, others will create beautiful and vast fantasy worlds full of magical goodies to discover. The name of the game here is exploring and being rewarded for doing so! Whether it be a cool new weapon, a secret story to experience, or simply a funny moment to share. 
 
 ## Hack & Slash
