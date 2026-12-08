@@ -1,0 +1,1 @@
+talk about conventional fps, third person, and hero shooters.

@@ -1,0 +1,1 @@
+info about playstation, grab some official statement from sony to give ideas, mention controversial plan to get rid of discs, top 5 game section

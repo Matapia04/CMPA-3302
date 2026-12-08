@@ -1,0 +1,1 @@
+same thing as playstation, mention how they've struggled in sales and fandom for a while now, top 5 games.

@@ -13,6 +13,11 @@ The ultimate brain workout! Strategy games come in a variety of IPs, Settings, a
 ## Real-Time Strategy 
 ![[starcraft 2.jpg]]
 > Get ready to flex your fingers in RTS games, as they require you to make life or death decisions for entire armies in constantly changing battlefields! Whether it be in far off planets in Starcraft or in medieval fields in Total War, they demand strict attention of the movement of your armies, supply lines, and resource gathering through home bases. 
+
+## MOBA
+picture of league of legends goes here
+
+Multiplayer-Online-Battle-Arena
 ## Navigation
 [[genres/index|Back to Genres]]
 [[action|Action Games]]
