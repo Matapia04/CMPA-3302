@@ -7,7 +7,7 @@ My topic idea for the semester will be focusing on my love and passion for video
 
 ## Main Categories 
 * [[genres/index.md|Diving into Gaming Genres]]
-* [[game-development/index.md|What is Game Development?]]
+* [[content/game-development/index|What is Game Development?]]
 * [[music/index.md|The World of Music in Gaming]]
 * [[gaming-consoles/index.md|Gaming Consoles]]
 * [[e-sports/index.md|E-sports]]
