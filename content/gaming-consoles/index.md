@@ -6,3 +6,14 @@ title: Gaming Consoles
 ## Nintendo Switch
 ![[controller.pdf]]
 I don't know what pdf to put for now, but pdf files work! 
+
+I'll probably have to make a genre about platformers for this because Of mario, and yoshi, and kirby, and donkeykong. 
+### Games
+
+## Playstation
+
+
+### Games
+## Xbox
+
+### Games
