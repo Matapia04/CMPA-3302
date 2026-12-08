@@ -8,12 +8,16 @@ title: Gaming Consoles
 I don't know what pdf to put for now, but pdf files work! 
 
 I'll probably have to make a genre about platformers for this because Of mario, and yoshi, and kirby, and donkeykong. 
-### Games
+
+Brief Introduction to Nintendo switch
+link
 
 ## Playstation
 
+Brief intro to playstation
+link
 
-### Games
 ## Xbox
 
-### Games
+Brief intro to xbox
+link
