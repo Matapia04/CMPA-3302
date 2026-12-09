@@ -1,23 +1,22 @@
 ---
 title: Gaming Consoles
 ---
-{Talk about the Modern Consoles out right now, and special stand out exclusives to share)
+Throughout the history of gaming, companies have come and gone, having tried to enter the console space and failing to grab a slice of the pie. But there are three companies that have walked hand in hand with the medium for decades: Nintendo, Sony, and Microsoft. Here I will give a brief introduction to each companies modern day console and help you dive deeper if you so wish!
 
-## Nintendo Switch
-![[controller.pdf]]
-I don't know what pdf to put for now, but pdf files work! 
+## Nintendo Switch 2
+![[nintendo switch 2.jpeg]] 
+Nintendo has always been the home to whimsy and wonder, and the newest console is home to much of the same. It also maintains the unique system of allowing you to place the console into a dock to play on your TV, or to take it out and play it on the go! 
 
-I'll probably have to make a genre about platformers for this because Of mario, and yoshi, and kirby, and donkeykong. 
+[[nintendo switch 2| Let's a-Go! Learn More!]]
 
-Brief Introduction to Nintendo switch
-link
+## Playstation 5
+![[ps5.jpg]]
+Sony's Playstation consoles have been 
 
-## Playstation
+[[playstation]]
 
-Brief intro to playstation
-link
-
-## Xbox
-
+## Xbox Series X/S 
+![[xbox series x.webp]]
 Brief intro to xbox
-link
+
+[[xbox]]

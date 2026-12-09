@@ -1,1 +1,0 @@
-info about nintendo and switch goes here, mention portability and genres they're most known for, hilariously they're the cheapest option, top 5 games section.
