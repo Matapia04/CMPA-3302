@@ -1,0 +1,1 @@
+talk about how the FGC went from local tournaments at arcades to convention centers, strong grass roots energy remains. mention evo

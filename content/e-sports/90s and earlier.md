@@ -1,0 +1,1 @@
+Talk about what games were played competitively back in the day, where they were played.

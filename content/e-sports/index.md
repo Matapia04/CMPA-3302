@@ -12,7 +12,7 @@ Link to ancient history tournaments, and a link to the fgc
 * [[the FGC|Birth of the FGC]]
 
 ## Rise of E-sports 
-Link to League of legends and Starcraft 2 pages here, page about E-sports orgs
+Link to League of legends and Starcraft 2 pages here
 * [[starcraft & league|Rise of Starcraft and League of Legends]]
 ## E-Sports now
 
@@ -21,5 +21,9 @@ Link to League of legends and Starcraft 2 pages here, page about E-sports orgs
 
 Link to Overwatch, Marvel Rivals, Valorant, i will probably have to make a genre page for Hero Shooters. 
 
-## Related Categories 
-(If possible I want the link to jump to the exact section of the genre page) Games like Overwatch and Marvel Rivals are [[genres/index|a more recent genre in gaming]] that have attracted millions of players wanting to prove their skills. 
+## Navigation
+* [[content/index|Home]]
+* [[content/e-sports/index|Back]]
+* [[music/index.md|The World of Music in Gaming]]
+* [[gaming-consoles/index.md|Gaming Consoles]]
+* [[history/index.md|History of Gaming]]

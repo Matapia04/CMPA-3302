@@ -15,7 +15,7 @@ Action Games are, naturally, all about Action! While most genres of gaming inclu
 >Character Action games share plenty of characteristics with Hack & Slash games, and fans often get the two confused. One of the key differences between the two genres can be showcased by Devil May Cry, shown in the image above. Specifically the "Savage!" on screen, as character action games track all attacks you do, the order you do them, and how often you repeat those attacks and the order of them and give you a rating. Many find great enjoyment learning how to utilize every attack in the game to its most and get the highest rating they can, which in DMC's case is "Smokin' Sexy Style!". Another difference is how character action games have more intense controls that go beyond clicking the square and triangle buttons, making mastering them very satisfying! 
 
 ## Navigation
-* [[genres/index|Return to Genres]]
+* [[genres/index|Back]]
 * [[fighting|Fighting Games]]
 * [[horror|Horror Games]]
 * [[rpg|RPG Games]]

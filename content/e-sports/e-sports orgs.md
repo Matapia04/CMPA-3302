@@ -1,0 +1,1 @@
+Talk about orgs like TSM, money around it

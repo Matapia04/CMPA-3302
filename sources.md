@@ -1,4 +1,12 @@
 [Nintendo Switch 2 Tech Specs - Nintendo US](https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/)
 [The complete history of esports: from origins to present day](https://esportsinsider.com/esports-history)
 [PlayStation says it will stop making physical games – and that should worry us all | Games | The Guardian](https://www.theguardian.com/games/2026/jul/07/playstation-sony-ending-physical-game-production)
+[How Video Games are Introducing New Audiences to Orchestral Music | CSO](https://www.cincinnatisymphony.org/about/watch-listen/fanfare-cincinnati/sept-oct-2025/how-video-games-are-introducing--new-audiences-to-orchestral-music/)
+[Movie Reviews, TV Reviews, Game Reviews, and Music Reviews - Metacritic](https://www.metacritic.com/)
+[How Gaming Changed in the 2010s](https://www.hollywoodreporter.com/lists/how-gaming-changed-2010s-1256603/mobile-gaming/)
+[2010s in video games - Wikipedia](https://en.wikipedia.org/wiki/2010s_in_video_games)
+[1990s in video games - Wikipedia](https://en.wikipedia.org/wiki/1990s_in_video_games)
+[2000s in video games - Wikipedia](https://en.wikipedia.org/wiki/2000s_in_video_games)
+[Reflecting on Gaming’s Evolution: A Nostalgic Look at How Gaming Has Transformed Since the 2000s - The Game of Nerds](https://thegameofnerds.com/2024/07/31/reflecting-on-gamings-evolution-a-nostalgic-look-at-how-gaming-has-transformed-since-the-2000s/)
+[10 Video Games That Defined the Early 2000s Gaming Era](https://fictionhorizon.com/video-games-that-defined-the-early-2000s-gaming-era/)
 

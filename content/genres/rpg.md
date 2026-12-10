@@ -1,5 +1,5 @@
 # Get your swords, potions, and maybe even guns ready! 
->RPGs, also known as "Role Playing Games", focus heavily on a world and narrative that center around your playable character, often allowing you to create a custom character of your own for the experience. Choices you make often have an impact on the characters around you and the story's narrative may remember it hours down the line or change entirely. RPGs aren't restricted to any setting or style of gameplay, you can play as a grizzled mercenary in a cyberpunk world in one game and as a master mage riding on horseback in another. Though in different regions of the world these games have become defined in their own unique ways, leading to "JRPGs" and "Western RPGs". 
+RPGs, also known as "Role Playing Games", focus heavily on a world and narrative that center around your playable character, often allowing you to create a custom character of your own for the experience. Choices you make often have an impact on the characters around you and the story's narrative may remember it hours down the line or change entirely. RPGs aren't restricted to any setting or style of gameplay, you can play as a grizzled mercenary in a cyberpunk world in one game and as a master mage riding on horseback in another. Though in different regions of the world these games have become defined in their own unique ways, leading to "JRPGs" and "Western RPGs". 
 
 ## JRPGs
 ![[ff 10.jpg]]
@@ -13,8 +13,10 @@
 
 
 ## Navigation 
-* [[genres/index|Return to Genres]]
+* [[genres/index|Back]]
 * [[action|Action Games]]
 * [[horror|Horror Games]]
 * [[fighting|Fighting Games]]
+* [[shooter|Shooting Games]]
 * [[strategy|Strategy Games]]
+* [[content/index|Home]]

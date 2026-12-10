@@ -19,8 +19,10 @@ picture of league of legends goes here
 
 Multiplayer-Online-Battle-Arena
 ## Navigation
-[[genres/index|Back to Genres]]
+[[genres/index|Back]]
 [[action|Action Games]]
 [[fighting|Fighting Games]]
 [[horror|Horror Games]]
 [[rpg|RPG Games]]
+[[content/genres/shooter|Shooting Games]]
+[[content/index|Home]]

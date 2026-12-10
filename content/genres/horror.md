@@ -24,8 +24,10 @@ Placeholder text for games that put more of a unique spin on the genres, perhaps
 ## Recommendations
 Placeholder List of games here that are standout examples of the genre: 
 ## Navigation
-* [[genres/index|Back to Genres]]
+* [[genres/index|Back]]
 * [[action|Action Games]]
-* [[rpg|RPG Games]]
 * [[fighting|Fighting Games]]
+* [[rpg|RPG Games]]
+* [[content/genres/shooter|Shooting Games]]
 * [[strategy|Strategy Games]]
+* [[content/index|Home]]
