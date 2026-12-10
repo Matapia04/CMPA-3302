@@ -8,11 +8,17 @@ E-sports, or Electronic Sports, have been a growing component of Gaming for a su
 ## The Early Days
 
 Link to ancient history tournaments, and a link to the fgc
+* [[90s and earlier|First Steps in the 90s]]
+* [[the FGC|Birth of the FGC]]
 
 ## Rise of E-sports 
 Link to League of legends and Starcraft 2 pages here, page about E-sports orgs
-
+* [[starcraft & league|Rise of Starcraft and League of Legends]]
 ## E-Sports now
+
+* [[e-sports orgs|E-Sports Organizations ]]
+* [[current day|Current Day E-Sports]]
+
 Link to Overwatch, Marvel Rivals, Valorant, i will probably have to make a genre page for Hero Shooters. 
 
 ## Related Categories 

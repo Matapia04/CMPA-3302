@@ -2,7 +2,7 @@
 ## What are Fighting Games? 
 Born in the Arcades scattered throughout Japan & America, fighting games have grown a passionate community rich in culture and competition. Fighting games are strictly 2 player games where each player controls 1 or a team of fighters in a competition of virtual fisticuffs. Fighting games come in a variety of art and game styles, but can broadly fit under 3 subgenres. 
 ## 2D Fighting Games
-> 2D Fighting games aren't strictly referring to art style, rather the plane of movement in which they're allowed to move: Up, Down, Left, and Right. Yet within this sub-genre of Fighting game, there's enough innovation to differentiate them even further. 
+2D Fighting games aren't strictly referring to art style, rather the plane of movement in which they're allowed to move: Up, Down, Left, and Right. Yet within this sub-genre of Fighting game, there's enough innovation to differentiate them even further. 
 ### Traditional Fighters
 ![[sf6.jpg]]
 >Traditional Fighters are synonymous with Street Fighter, these refer to fighting games that are more straight forward design wise. There's no crazy gimmicks, and whatever is found here is usually found in every other fighting game, such as it's 1v1 nature, slower paced gameplay, regular use of meters for things like super moves, etc.  
@@ -47,3 +47,4 @@ Terminology commonly used throughout all Fighting Games:
 * [[action|Action Games]]
 * [[horror|Horror Games]]
 * [[strategy|Strategy Games]]
+* [[content/index|Home]]

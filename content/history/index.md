@@ -1,4 +1,13 @@
 ---
 title: "History of Gaming: Consoles, Developers, & Icons"
 ---
-General History of Video Games, from the 90s to now, with noteworthy events  such as breakout games, rise and fall of consoles, and iconic game releases having their own sections
+# Lets take a Trip down Memory Road! 
+
+General description of where gaming started to the behemoth it is now
+
+## The 90s 
+A simpler time for simpler people and simpler games ! 
+[[content/history/90s|Go waaaaay back to learn more! ]]
+
+## The 2000s
+

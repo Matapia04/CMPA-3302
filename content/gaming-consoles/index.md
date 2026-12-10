@@ -13,10 +13,10 @@ Nintendo has always been the home to whimsy and wonder, and the newest console i
 ![[ps5.jpg]]
 Sony's Playstation consoles have been at the forefront of gaming for much of its history, especially recently. I'm sure if you asked 10 people, at least 8 of them would have Ps5s! 
 
-[[playstation]]
+[[playstation|Let's Dive into the World of Playstation!]]
 
 ## Xbox Series X/S 
 ![[xbox series x.webp]]
 The Xbox console has departed from it's glory days of being married to Mountain Dew and pop culture, but it still holds its place as a pillar of the gaming world. 
 
-[[xbox]]
+[[xbox|Let's crack upon some Dew like the good ol' days unc]]

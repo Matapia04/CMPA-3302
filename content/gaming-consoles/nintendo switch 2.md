@@ -22,4 +22,5 @@ Fire Emblem: Fortune's Weave
 ## Navigation 
 * [[gaming-consoles/index|Back]]
 * [[gaming-consoles/playstation|Playstation 5]]
-* [[gaming-consoles/xbox|Xbox Series X/S]]
+* [[gaming-consoles/xbox|Xbox Series X & S]]
+* [[content/index|Home]]
