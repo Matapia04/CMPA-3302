@@ -17,8 +17,6 @@ Link to ancient history tournaments, and a link to the fgc
 
 
 ## Navigation
-* [[content/index|Home]]
 * [[genres/index.md|Diving into Gaming Genres]]
-* [[music/index.md|The World of Music in Gaming]]
 * [[gaming-consoles/index.md|Gaming Consoles]]
 * [[history/index.md|History of Gaming]]
