@@ -24,5 +24,5 @@ Multiplayer-Online-Battle-Arena
 [[fighting|Fighting Games]]
 [[horror|Horror Games]]
 [[rpg|RPG Games]]
-[[content/genres/shooter|Shooting Games]]
-[[content/index|Home]]
+[[genres/shooter|Shooting Games]]
+[[/index|Home]]

@@ -11,3 +11,4 @@
 [10 Video Games That Defined the Early 2000s Gaming Era](https://fictionhorizon.com/video-games-that-defined-the-early-2000s-gaming-era/)
 [History of mobile games - Wikipedia](https://en.wikipedia.org/wiki/History_of_mobile_games)
 [Why Virtual Reality May Never Take Off: Tech Expert Insights](https://startuphakk.com/why-vr-might-never-fully-take-off-insights-from-25-years-of-software-development-experience/)
+DiFrancisco-Donoghue J, De Las Heras B, Li O, Middleton J, Jung MK. Gaming in Pandemic Times: An International Survey Assessing the Effects of COVID-19 Lockdowns on Young Video Gamers' Health. Int J Environ Res Public Health. 2023 Sep 28;20(19):6855. doi: 10.3390/ijerph20196855. PMID: 37835124; PMCID: PMC10572799.
