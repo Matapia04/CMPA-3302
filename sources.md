@@ -14,3 +14,6 @@
 DiFrancisco-Donoghue J, De Las Heras B, Li O, Middleton J, Jung MK. Gaming in Pandemic Times: An International Survey Assessing the Effects of COVID-19 Lockdowns on Young Video Gamers' Health. Int J Environ Res Public Health. 2023 Sep 28;20(19):6855. doi: 10.3390/ijerph20196855. PMID: 37835124; PMCID: PMC10572799.
 [James Goddard saw the birth of the Street Fighter II phenomenon](https://www.gamedeveloper.com/business/james-goddard-saw-the-birth-of-the-i-street-fighter-ii-i-phenomenon)
 [History of Esports | CDW](https://www.cdw.com/content/cdw/en/articles/hardware/history-of-esports.html#3)
+[Evolution Championship Series - Wikipedia](https://en.wikipedia.org/wiki/Evolution_Championship_Series)
+[Battle by the Bay - Wikipedia](https://en.wikipedia.org/wiki/Battle_by_the_Bay)
+[Fighting game community - Wikipedia](https://en.wikipedia.org/wiki/Fighting_game_community)

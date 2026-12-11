@@ -1,4 +1,4 @@
-Talk about what games were played competitively back in the day, where they were played.
+While games 
 
 
 ## Street Fighter 2 creates the FGC 
