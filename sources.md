@@ -9,4 +9,5 @@
 [2000s in video games - Wikipedia](https://en.wikipedia.org/wiki/2000s_in_video_games)
 [Reflecting on Gaming’s Evolution: A Nostalgic Look at How Gaming Has Transformed Since the 2000s - The Game of Nerds](https://thegameofnerds.com/2024/07/31/reflecting-on-gamings-evolution-a-nostalgic-look-at-how-gaming-has-transformed-since-the-2000s/)
 [10 Video Games That Defined the Early 2000s Gaming Era](https://fictionhorizon.com/video-games-that-defined-the-early-2000s-gaming-era/)
-
+[History of mobile games - Wikipedia](https://en.wikipedia.org/wiki/History_of_mobile_games)
+[Why Virtual Reality May Never Take Off: Tech Expert Insights](https://startuphakk.com/why-vr-might-never-fully-take-off-insights-from-25-years-of-software-development-experience/)

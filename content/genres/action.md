@@ -1,3 +1,6 @@
+---
+title: Action Games
+---
 
 # Hi-Yah! Action! 
 Action Games are, naturally, all about Action! While most genres of gaming include action, games in these genres focus heavily on it. Your goal is to shoot better, hit harder, live longer, and to do all these things more and more stylishly along the way. 
