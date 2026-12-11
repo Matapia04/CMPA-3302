@@ -10,6 +10,10 @@ Placeholder text for Intro to gaming genres that I don't know what I'm going to 
 * [[shooter|Shooter Games]]
 * [[strategy|Strategy Games ]]
 * [[rpg|RPG Games]]
-### Return
+### Navigation
 * [[content/index|Home]]
+* [[music/index.md|The World of Music in Gaming]]
+* [[gaming-consoles/index.md|Gaming Consoles]]
+* [[e-sports/index.md|E-sports]]
+* [[history/index.md|History of Gaming]]
 

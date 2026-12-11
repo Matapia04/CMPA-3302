@@ -23,7 +23,7 @@ Link to Overwatch, Marvel Rivals, Valorant, i will probably have to make a genre
 
 ## Navigation
 * [[content/index|Home]]
-* [[content/e-sports/index|Back]]
+* [[genres/index.md|Diving into Gaming Genres]]
 * [[music/index.md|The World of Music in Gaming]]
 * [[gaming-consoles/index.md|Gaming Consoles]]
 * [[history/index.md|History of Gaming]]
