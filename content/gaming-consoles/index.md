@@ -22,8 +22,6 @@ The Xbox console has departed from it's glory days of being married to Mountain 
 [[xbox|Let's crack upon some Dew like the good ol' days unc]]
 
 ## Navigation
-* [[content/index|Home]]
 * [[genres/index.md|Diving into Gaming Genres]]
-* [[music/index.md|The World of Music in Gaming]]
 * [[e-sports/index.md|E-sports]]
 * [[history/index.md|History of Gaming]]

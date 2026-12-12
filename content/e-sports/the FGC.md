@@ -1,4 +1,4 @@
-talk about how the FGC went from local tournaments at arcades to convention centers, strong grass roots energy remains. mention evo
+The FGC is just as much about its players as it is the tournaments they participate them. Through their combined competitive drive and passion for their communities, the FGC has made massive steps into becoming the most exciting thing to watch for millions of people. 
 
 # From Grassroots tournaments to Convention Centers
 
@@ -54,3 +54,9 @@ Established in 2000, Based in Houston, TX, Texas Showdown boasts the title of "O
 The Fighting Game Community is full of passionate players eager to compete with one another and uplift beginners in equal measure. Fighting games are notoriously difficult to learn, the games themselves have constantly struggled with teaching players how to learn the various systems. And it's nearly an impossible task when even something as simple as moving around the screen is one of the deepest interactions you can participate in with your opponent, often times the better player knows how to move around better then you, comboing better is secondary. And these aspects create lasting friendships and rivalries that grow from Arcade meetings to spectacular matches in convention center arenas. 
 # Grassroots Core
 Many members of the FGC who have become pillars of the community preach that they shouldn't be swept away by the glamour of massive arenas and huge prize pools. The idea that the FGC grew from a passionate few should remain clear in every influential figures heart, and smaller community run tournaments should never be discouraged by attendance numbers and to keep the passion alive in their own communities. 
+
+## Navigation
+* [[e-sports/index|Back]]
+* [[current day|Current Day E-Sports]]
+* [[e-sports orgs|E-Sports Organizations ]]
+* [[90s and earlier|First Steps in the 90s]]

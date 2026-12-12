@@ -1,6 +1,6 @@
-Talk about orgs like TSM, money around it
+
 # Who do you go for? What? No, I'm not talking about Sports, I mean what E-Sports Team
-Do not say that to anybody you psycho
+E-sports didn't grow overnight, and similarly it took a lot of time for organizations to form around video games and give players a path to turn their hobbies into careers. 
 
 ## MLG & KeSPA bring E-Sports to the forefront 
 
@@ -23,3 +23,9 @@ It was so successful that in 2011 teams naturally formed around the game, notabl
 ## Online Streaming Connects to New Audiences
 
 What was an additional boon to these organizations was the introduction of live streaming. Not only were the official matches streamed to millions of fans, but the players themselves were able to stream their own individual matches outside of a pro setting. This allowed teams to establish connections to sponsor deals and establish an NFL level contract with various games, where they were guaranteed a share of profits and allowing players to make legitimate careers out of playing video games. 
+
+## Navigation
+* [[e-sports/index|Back]]
+* [[the FGC|Birth of the FGC]]
+* [[e-sports orgs|E-Sports Organizations ]]
+* [[90s and earlier|First Steps in the 90s]]

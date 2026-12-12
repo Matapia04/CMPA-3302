@@ -17,3 +17,6 @@ DiFrancisco-Donoghue J, De Las Heras B, Li O, Middleton J, Jung MK. Gaming in Pa
 [Evolution Championship Series - Wikipedia](https://en.wikipedia.org/wiki/Evolution_Championship_Series)
 [Battle by the Bay - Wikipedia](https://en.wikipedia.org/wiki/Battle_by_the_Bay)
 [Fighting game community - Wikipedia](https://en.wikipedia.org/wiki/Fighting_game_community)
+[Korea e-Sports Association - Liquipedia - The StarCraft II Encyclopedia](https://liquipedia.net/starcraft2/Korea_e-Sports_Association)
+[Korea e-Sports Association - Wikipedia](https://en.wikipedia.org/wiki/Korea_e-Sports_Association)
+[History of esports: Timeline from 1958 to 2026](https://esports.gg/news/esports/the-history-of-esports/)
