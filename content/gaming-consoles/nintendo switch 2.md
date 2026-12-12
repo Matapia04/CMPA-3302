@@ -14,17 +14,17 @@ Some may say that platforming games aren't Action - Adventure, and to them I say
 # My Recommendations
 If you have a Nintendo Switch 2, then you should get these games yesterday! 
 
-![[xenoblade.jpg]]
-Xenoblade Chronicles (get all of them!)
+## Xenoblade Chronicles 
+![[xenoblade.jpg]] (get all of them!)
 
+## Splatoon 3
 ![[splatoon.jpeg]]
-Splatoon 3 
-
+ 
+## Donkey Kong Bananza! 
 ![[dk dk.webp]]
-Donkey Kong Bananaza
 
+## Fire Emblem: Fortune's Weave
 ![[fefw.jpg]]
-Fire Emblem: Fortune's Weave
 
 ## Navigation 
 * [[gaming-consoles/index|Back]]

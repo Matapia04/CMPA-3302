@@ -1,7 +1,11 @@
 # Info 
 ![[playing ps5.avif]] The PlayStation 5 is the newest console from Sony, and thankfully much quieter then the PlayStation 4. The Specs include: 
-* 
+* Custom 8-Core AMD Zen 2 CPU
+* Custom AMD GPU
+* 16 GB of GDDR6 Memory
+* Custom High-Speed SSD
 
+The inner workings of the Ps5 are an enigma.....
 # Accessories 
 
 ## Ps Portal 

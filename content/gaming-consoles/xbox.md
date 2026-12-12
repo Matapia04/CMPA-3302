@@ -1,7 +1,17 @@
 ![[xbox series x.webp]]
 # Info
-The most recent Era of Xbox gaming has arrived with the Xbox Series X and S, and it's unfortunately mired in controversies. The specs include: 
-* 
+The most recent Era of Xbox gaming has arrived with the Xbox Series X and S, and it's unfortunately mired in controversies. This generation of Xbox has the high powered X, and the cheaper and weaker powered S. 
+
+The Specs for the X are:
+* 8 Core Custom AMD Zen 2 CPU
+* 12 TFLOPS Custom RDNA 2 GPU
+* 16 GBs of GDDR6 Memory
+* 1 or 2TB Custom NVMe SSD
+The Specs for the S are: 
+* 8 Core custom AMD Zen 2 CPU
+* 4 TFLOPS Custom RDNA 2 GPU
+* 10 GBs of GDDR6 Memory
+* 512GB or 1TB Custom NVMe SSD
 ## Xbox's Spending Spree
 Feeling the pressure from their own fans and their rival console from Sony, Xbox moved to acquire various game developer studios in an effort to bolster their library of games. 
 * In 2023, Xbox closed a deal for 75 Billion dollars to acquire the behemoth of gaming: Activision, containing numerous billion dollar gaming franchises such as Call of Duty, World of Warcraft, and more
