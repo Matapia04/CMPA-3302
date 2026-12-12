@@ -1,5 +1,7 @@
+![[xbox series x.webp]]
 # Info
-same thing as playstation, mention how they've struggled in sales and fandom for a while now, top 5 games.
+The most recent Era of Xbox gaming has arrived with the Xbox Series X and S, and it's unfortunately mired in controversies. The specs include: 
+* 
 ## Xbox's Spending Spree
 Feeling the pressure from their own fans and their rival console from Sony, Xbox moved to acquire various game developer studios in an effort to bolster their library of games. 
 * In 2023, Xbox closed a deal for 75 Billion dollars to acquire the behemoth of gaming: Activision, containing numerous billion dollar gaming franchises such as Call of Duty, World of Warcraft, and more
@@ -17,7 +19,7 @@ The deals Xbox makes for developers to agree to sacrificing the revenue that com
 
 What is true however, is that to make Game Pass worth it, the library of games needs to be ever expanding with worth while games to both entice new customers and to retain your existing userbase. 
 
-![[cancel.avif]]
+![[cancel 2.webp]]
 
 Claiming the reason to be funding projects and responding to changes to the market, Xbox hiked the price of Game Pass Ultimate from 19.99 to 29.99, faced with an already underwhelming library, this caused millions of users to cancel their subscriptions, dealing another severe blow to their brand. 
 ## New Ownership
@@ -27,11 +29,12 @@ In the past 2 years, people were suspecting that Xbox would go the way of Sega, 
 This trend stopped earlier this year when their long standing CEO Phil Spencer was replaced by Microsoft, the parent company. The new CEO, Asha Sharma, has only just come to power. And the only thing she's done aside from make promises to bring them back to the good old says is firing thousands of employees. While her claims be true, this adds another strike to the Xbox brand, and it's yet to be seen how they proceed. 
 
 # Recommendations
-![[halo.jpg]]
-Halo Infinite
 
+## Halo Infinite
+![[halo.jpg]]
+
+## Gears of War 5
 ![[gears.webp]]
-Gears of War
 
 
 ## Navigation

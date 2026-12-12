@@ -13,9 +13,17 @@ Nintendo consoles have historically relied on Nintendo themselves to provide man
 Some may say that platforming games aren't Action - Adventure, and to them I say Phooey! 
 # My Recommendations
 If you have a Nintendo Switch 2, then you should get these games yesterday! 
-Xenoblade Chronicles 
+
+![[xenoblade.jpg]]
+Xenoblade Chronicles (get all of them!)
+
+![[splatoon.jpeg]]
 Splatoon 3 
+
+![[dk dk.webp]]
 Donkey Kong Bananaza
+
+![[fefw.jpg]]
 Fire Emblem: Fortune's Weave
 
 ## Navigation 

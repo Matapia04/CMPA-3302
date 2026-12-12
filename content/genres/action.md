@@ -24,4 +24,4 @@ Action Games are, naturally, all about Action! While most genres of gaming inclu
 * [[rpg|RPG Games]]
 * [[shooter|Shooter Games]]
 * [[strategy|Strategy Games]]
-* [[content/index|Home]]
+
