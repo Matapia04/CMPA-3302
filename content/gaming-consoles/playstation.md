@@ -1,5 +1,6 @@
 # Info 
-![[playing ps5.avif]] The PlayStation 5 is the newest console from Sony, and thankfully much quieter then the PlayStation 4. The Specs include: 
+![[blegh.webp]]
+ The PlayStation 5 is the newest console from Sony, and thankfully much quieter then the PlayStation 4. The Specs include: 
 * Custom 8-Core AMD Zen 2 CPU
 * Custom AMD GPU
 * 16 GB of GDDR6 Memory
@@ -37,4 +38,4 @@ If you own a Ps5, don't miss out on these games!
 ## Navigation 
 * [[gaming-consoles/index|Back]]
 * [[nintendo switch 2|Nintendo Switch 2]]
-* [[gaming-consoles/xbox|Xbox Series X/S]]
+* [[gaming-consoles/xbox|Xbox Series X & S]]
