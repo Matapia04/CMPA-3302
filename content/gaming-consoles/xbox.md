@@ -49,5 +49,5 @@ This trend stopped earlier this year when their long standing CEO Phil Spencer w
 
 ## Navigation
 * [[content/gaming-consoles/index|Back]]
-* [[Playstation]]
+* [[playstation|PlayStation 5]]
 * [[Nintendo Switch 2]]

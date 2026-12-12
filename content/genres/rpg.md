@@ -19,4 +19,3 @@ RPGs, also known as "Role Playing Games", focus heavily on a world and narrative
 * [[fighting|Fighting Games]]
 * [[shooter|Shooting Games]]
 * [[strategy|Strategy Games]]
-* [[content/index|]]

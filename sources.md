@@ -20,3 +20,8 @@ DiFrancisco-Donoghue J, De Las Heras B, Li O, Middleton J, Jung MK. Gaming in Pa
 [Korea e-Sports Association - Liquipedia - The StarCraft II Encyclopedia](https://liquipedia.net/starcraft2/Korea_e-Sports_Association)
 [Korea e-Sports Association - Wikipedia](https://en.wikipedia.org/wiki/Korea_e-Sports_Association)
 [History of esports: Timeline from 1958 to 2026](https://esports.gg/news/esports/the-history-of-esports/)
+[Why Xbox Game Pass Is So Attractive For Devs, Whether It Cannibalizes Sales Or Not - GameSpot](https://www.gamespot.com/articles/why-xbox-game-pass-is-so-attractive-for-devs-whether-it-cannibalizes-sales-or-not/1100-6512698/)
+[Gaming subscriptions price hikes shock players​ | Cybernews](https://cybernews.com/gaming/gaming-price-hikes-broke-illusion-unlimited-play/)
+[How Xbox lost 64 cents on every dollar despite owning Call of Duty​ | Cybernews](https://cybernews.com/gaming/xbox-billions-game-studio-jobs-cuts/)
+[The complete history of esports: from origins to present day](https://esportsinsider.com/esports-history)
+[When Did Sega Stop Making Consoles? - AEANET](https://www.aeanet.org/when-did-sega-stop-making-consoles/)

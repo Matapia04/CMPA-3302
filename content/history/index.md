@@ -22,8 +22,6 @@ The Here and Now!
 [[history/2020s|Don't really need to go back at all to learn more!]]
 
 ## Navigation
-* [[content/index|Home]]
 * [[genres/index.md|Diving into Gaming Genres]]
-* [[music/index.md|The World of Music in Gaming]]
 * [[gaming-consoles/index.md|Gaming Consoles]]
 * [[e-sports/index.md|E-sports]]
