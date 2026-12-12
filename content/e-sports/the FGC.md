@@ -3,7 +3,7 @@ The FGC is just as much about its players as it is the tournaments they particip
 # From Grassroots tournaments to Convention Centers
 
 ## Street Fighter 2 Sparks the Fire
-![[]]
+![[fgc.webp]]
 The release of Streetfighter 2 into Arcades brought was considered a fun time waster into a realm of serious competition and community. With players sharing knowledge and challenging each other to find out who was better, it created a frenzy for fighting games.
 
 ## Battle By the Bay

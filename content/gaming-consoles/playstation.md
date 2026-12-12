@@ -29,8 +29,7 @@ If you own a Ps5, don't miss out on these games!
 ![[phantom.jpg]]
 
 ## Spider-Man
-![[spider-man.avif]]
-
+![[a;ojfioajd.jpg]]
 ## God of War 
 ![[kratos.webp]]
 
